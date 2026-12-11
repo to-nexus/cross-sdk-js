@@ -42,14 +42,14 @@
     "prettier": "prettier --check '{src,test}/**/*.{js,ts,jsx,tsx}'"
   },
   "dependencies": {
-    "@to-nexus/core": "2.19.15",
+    "@to-nexus/core": "2.19.17",
     "@walletconnect/events": "1.0.1",
     "@walletconnect/heartbeat": "1.2.2",
     "@walletconnect/jsonrpc-utils": "1.0.8",
     "@walletconnect/logger": "2.1.2",
     "@walletconnect/time": "1.0.2",
     "@walletconnect/types": "2.19.0",
-    "@walletconnect/utils": "2.19.0",
+    "@walletconnect/utils": "2.22.4",
     "events": "3.3.0"
   },
   "devDependencies": {

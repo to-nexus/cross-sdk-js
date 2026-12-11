@@ -30,7 +30,7 @@
     "@to-nexus/appkit-common": "workspace:*",
     "@to-nexus/appkit-core": "workspace:*",
     "@to-nexus/appkit-utils": "workspace:*",
-    "@to-nexus/universal-provider": "2.19.15",
+    "@to-nexus/universal-provider": "2.19.17",
     "@wallet-standard/app": "1.1.0",
     "@wallet-standard/base": "1.1.0",
     "bitcoinjs-lib": "6.1.10",
@@ -40,7 +40,7 @@
     "@leather.io/rpc": "2.1.21",
     "@vitest/coverage-v8": "2.1.3",
     "@wallet-standard/features": "1.0.3",
-    "@walletconnect/types": "2.18.0",
+    "@walletconnect/types": "2.22.4",
     "vitest": "2.1.9"
   },
   "author": "Nexus <support@to.nexus> (https://to.nexus)",
