@@ -212,10 +212,10 @@ importers:
     dependencies:
       '@reown/appkit':
         specifier: ^1.8.11
-        version: 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
+        version: 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@reown/appkit-adapter-wagmi':
         specifier: ^1.8.11
-        version: 1.8.24(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))(zod@3.25.76)
+        version: 1.8.24(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@tanstack/react-query':
         specifier: ^5.56.2
         version: 5.108.0(@types/react@19.0.0)(react@19.0.4)
@@ -236,7 +236,7 @@ importers:
         version: link:../../packages/sdk
       '@wagmi/core':
         specifier: ^2.22.1
-        version: 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))
+        version: 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))
       ethers:
         specifier: ^6.13.0
         version: 6.13.2(bufferutil@4.2.0)(utf-8-validate@5.0.10)
@@ -251,10 +251,10 @@ importers:
         version: 9.0.1
       viem:
         specifier: ^2.38.0
-        version: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
+        version: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       wagmi:
         specifier: ^2.18.2
-        version: 2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76)
+        version: 2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(zod@4.6.7)
     devDependencies:
       '@types/react-dom':
         specifier: ^19.1.6
@@ -312,8 +312,8 @@ importers:
         specifier: 1.0.3
         version: 1.0.3
       '@walletconnect/types':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4
       vitest:
         specifier: 2.1.9
         version: 2.1.9(@types/node@22.13.4)(@vitest/ui@2.1.8)(happy-dom@15.11.7)(jsdom@24.1.0(bufferutil@4.2.0)(utf-8-validate@5.0.10))(terser@5.51.2)
@@ -349,10 +349,10 @@ importers:
         version: link:../../wallet
       '@to-nexus/universal-provider':
         specifier: 2.19.15
-        version: 2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)
+        version: 2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@6.0.6)(zod@4.6.7)
       '@walletconnect/utils':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       ethers:
         specifier: '>=6'
         version: 6.13.2(bufferutil@4.2.0)(utf-8-validate@6.0.6)
@@ -366,13 +366,13 @@ importers:
     devDependencies:
       '@vitest/coverage-v8':
         specifier: 2.1.3
-        version: 2.1.3(vitest@2.1.9(@types/node@22.13.4)(@vitest/ui@2.1.8)(happy-dom@15.11.7)(jsdom@24.1.0(bufferutil@4.2.0)(utf-8-validate@5.0.10))(terser@5.51.2))
+        version: 2.1.3(vitest@2.1.9(@types/node@22.13.4)(@vitest/ui@2.1.8(vitest@2.1.9))(happy-dom@15.11.7)(jsdom@24.1.0(bufferutil@4.2.0)(utf-8-validate@6.0.6))(terser@5.51.2))
       '@walletconnect/types':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4
       vitest:
         specifier: 2.1.9
-        version: 2.1.9(@types/node@22.13.4)(@vitest/ui@2.1.8)(happy-dom@15.11.7)(jsdom@24.1.0(bufferutil@4.2.0)(utf-8-validate@5.0.10))(terser@5.51.2)
+        version: 2.1.9(@types/node@22.13.4)(@vitest/ui@2.1.8(vitest@2.1.9))(happy-dom@15.11.7)(jsdom@24.1.0(bufferutil@4.2.0)(utf-8-validate@6.0.6))(terser@5.51.2)
 
   packages/adapters/polkadot:
     dependencies:
@@ -433,7 +433,7 @@ importers:
         version: link:../../wallet
       '@to-nexus/universal-provider':
         specifier: 2.19.15
-        version: 2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@6.0.6)
+        version: 2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@6.0.6)(zod@4.6.7)
       '@wallet-standard/app':
         specifier: 1.1.0
         version: 1.1.0
@@ -447,11 +447,11 @@ importers:
         specifier: 1.1.0
         version: 1.1.0
       '@walletconnect/types':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4
       '@walletconnect/utils':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       valtio:
         specifier: 1.13.2
         version: 1.13.2(@types/react@19.0.0)(react@19.0.4)
@@ -521,8 +521,8 @@ importers:
         specifier: 2.19.15
         version: 2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@walletconnect/utils':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       valtio:
         specifier: 1.13.2
         version: 1.13.2(@types/react@19.0.0)(react@19.0.4)
@@ -544,8 +544,8 @@ importers:
         specifier: ^2.22.1
         version: 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))
       '@walletconnect/types':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4
       viem:
         specifier: ^2.38.0
         version: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -586,11 +586,11 @@ importers:
         specifier: 2.19.15
         version: 2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@6.0.6)(zod@4.6.7)
       '@walletconnect/types':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4
       '@walletconnect/utils':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       bs58:
         specifier: 6.0.0
         version: 6.0.0
@@ -936,7 +936,7 @@ importers:
     dependencies:
       '@to-nexus/core':
         specifier: 2.19.15
-        version: 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
+        version: 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@walletconnect/events':
         specifier: 1.0.1
         version: 1.0.1
@@ -956,8 +956,8 @@ importers:
         specifier: 2.19.0
         version: 2.19.0
       '@walletconnect/utils':
-        specifier: 2.19.0
-        version: 2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       events:
         specifier: 3.3.0
         version: 3.3.0
@@ -984,8 +984,8 @@ importers:
         specifier: workspace:*
         version: link:../wallet
       '@walletconnect/utils':
-        specifier: 2.18.0
-        version: 2.18.0
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       lit:
         specifier: 3.1.0
         version: 3.1.0
@@ -1145,7 +1145,7 @@ importers:
     dependencies:
       '@to-nexus/sign-client':
         specifier: 2.19.15
-        version: 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
+        version: 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@walletconnect/events':
         specifier: 1.0.1
         version: 1.0.1
@@ -1171,8 +1171,8 @@ importers:
         specifier: 2.19.0
         version: 2.19.0
       '@walletconnect/utils':
-        specifier: 2.19.0
-        version: 2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
+        specifier: 2.22.4
+        version: 2.22.4(typescript@5.7.3)(zod@4.6.7)
       events:
         specifier: 3.3.0
         version: 3.3.0
@@ -2907,6 +2907,10 @@ packages:
     resolution: {integrity: sha512-w8CVbdkDrVXFJbfBSlDfafDR6BAkpDmv1bC1UJVCoVny5tW2RKAdn9i68Xf7asYT4TnUhl/hN4zfUiKQq9II4g==}
     engines: {node: '>=16.0.0'}
 
+  '@msgpack/msgpack@3.1.2':
+    resolution: {integrity: sha512-JEW4DEtBzfe8HvUYecLU9e6+XJnKDlUAIve8FvPzF3Kzs6Xo/KuZkZJsDH0wJXl/qEZbeeE7edxDNY3kMs39hQ==}
+    engines: {node: '>= 18'}
+
   '@msgpack/msgpack@3.1.3':
     resolution: {integrity: sha512-47XIizs9XZXvuJgoaJUIE2lFoID8ugvc0jzSHP+Ptfk8nTbnR8g788wv48N03Kx0UkAv559HWRQ3yzOgzlRNUA==}
     engines: {node: '>= 18'}
@@ -4532,6 +4536,9 @@ packages:
   '@walletconnect/logger@2.1.2':
     resolution: {integrity: sha512-aAb28I3S6pYXZHQm5ESB+V6rDqIYfsnHaQyzFbwUUBFY4H0OXx/YtTl8lvhUNhMMfb9UxbwEBS253TlXUYJWSw==}
 
+  '@walletconnect/logger@3.0.0':
+    resolution: {integrity: sha512-DDktPBFdmt5d7U3sbp4e3fQHNS1b6amsR8FmtOnt6L2SnV7VfcZr8VmAGL12zetAR+4fndegbREmX0P8Mw6eDg==}
+
   '@walletconnect/logger@3.0.2':
     resolution: {integrity: sha512-7wR3wAwJTOmX4gbcUZcFMov8fjftY05+5cO/d4cpDD8wDzJ+cIlKdYOXaXfxHLSYeDazMXIsxMYjHYVDfkx+nA==}
 
@@ -4561,9 +4568,6 @@ packages:
   '@walletconnect/time@1.0.2':
     resolution: {integrity: sha512-uzdd9woDcJ1AaBZRhqy5rNC9laqWGErfc4dxA9a87mPdKOgWMD85mcFo9dIYIts/Jwocfwn07EC6EzclKubk/g==}
 
-  '@walletconnect/types@2.18.0':
-    resolution: {integrity: sha512-g0jU+6LUuw3E/EPAQfHNK2xK/95IpRfz68tdNAFckLmefZU6kzoE1mIM1SrPJq8rT9kUPp6/APMQE+ReH2OdBA==}
-
   '@walletconnect/types@2.19.0':
     resolution: {integrity: sha512-Ttse3p3DCdFQ/TRQrsPMQJzFr7cb/2AF5ltLPzXRNMmapmGydc6WO8QU7g/tGEB3RT9nHcLY2aqlwsND9sXMxA==}
 
@@ -4572,6 +4576,9 @@ packages:
 
   '@walletconnect/types@2.21.1':
     resolution: {integrity: sha512-UeefNadqP6IyfwWC1Yi7ux+ljbP2R66PLfDrDm8izmvlPmYlqRerJWJvYO4t0Vvr9wrG4Ko7E0c4M7FaPKT/sQ==}
+
+  '@walletconnect/types@2.22.4':
+    resolution: {integrity: sha512-KJdiS9ezXzx1uASanldYaaenDwb42VOQ6Rj86H7FRwfYddhNnYnyEaDjDKOdToGRGcpt5Uzom6qYUOnrWEbp5g==}
 
   '@walletconnect/types@2.23.7':
     resolution: {integrity: sha512-6PAKK+iR2IntmlkCFLMAHjYeIaerCJJYRDmdRimhon0u+aNmQT+HyGM6zxDAth0rdpBD7qEvKP5IXZTE7KFUhw==}
@@ -4593,9 +4600,6 @@ packages:
   '@walletconnect/universal-provider@2.26.0':
     resolution: {integrity: sha512-Xxap1/U8qNY4k9M+ohV+99n4gUeUeB3iJt60o9RgfHkekbdk16PIp4ayo16pg8hqmam1sNVR6+rR3qL0tuaK3g==}
 
-  '@walletconnect/utils@2.18.0':
-    resolution: {integrity: sha512-6AUXIcjSxTHGRsTtmUP/oqudtwRILrQqrJsH3jS5T28FFDzZt7+On6fR4mXzi64k4nNYeWg1wMCGLEdtxmGbZQ==}
-
   '@walletconnect/utils@2.19.0':
     resolution: {integrity: sha512-LZ0D8kevknKfrfA0Sq3Hf3PpmM8oWyNfsyWwFR51t//2LBgtN2Amz5xyoDDJcjLibIbKAxpuo/i0JYAQxz+aPA==}
 
@@ -4604,6 +4608,9 @@ packages:
 
   '@walletconnect/utils@2.21.1':
     resolution: {integrity: sha512-VPZvTcrNQCkbGOjFRbC24mm/pzbRMUq2DSQoiHlhh0X1U7ZhuIrzVtAoKsrzu6rqjz0EEtGxCr3K1TGRqDG4NA==}
+
+  '@walletconnect/utils@2.22.4':
+    resolution: {integrity: sha512-coAPrNiTiD+snpiXQyXakMVeYcddqVqII7aLU39TeILdPoXeNPc2MAja+MF7cKNM/PA3tespljvvxck/oTm4+Q==}
 
   '@walletconnect/utils@2.23.7':
     resolution: {integrity: sha512-3p38gNrkVcIiQixVrlsWSa66Gjs5PqHOug2TxDgYUVBW5NcKjwQA08GkC6CKBQUfr5iaCtbfy6uZJW1LKSIvWQ==}
@@ -11191,35 +11198,6 @@ snapshots:
       '@babel/helper-string-parser': 7.29.14
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@base-org/account@2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@coinbase/cdp-sdk': 1.62.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@noble/hashes': 1.4.0
-      clsx: 1.2.1
-      eventemitter3: 5.0.1
-      idb-keyval: 6.2.1
-      ox: 0.6.9(typescript@5.7.3)(zod@3.25.76)
-      preact: 10.24.2
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      zustand: 5.0.3(@types/react@19.0.0)(react@19.0.4)(use-sync-external-store@1.4.0(react@19.0.4))
-    transitivePeerDependencies:
-      - '@types/react'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - bufferutil
-      - debug
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - mppx
-      - react
-      - supports-color
-      - typescript
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
-
   '@base-org/account@2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@coinbase/cdp-sdk': 1.62.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
@@ -11248,36 +11226,6 @@ snapshots:
       - use-sync-external-store
       - utf-8-validate
       - zod
-
-  '@base-org/account@2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
-    dependencies:
-      '@coinbase/cdp-sdk': 1.62.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@noble/hashes': 1.4.0
-      clsx: 1.2.1
-      eventemitter3: 5.0.1
-      idb-keyval: 6.2.1
-      ox: 0.6.9(typescript@5.7.3)(zod@4.6.7)
-      preact: 10.24.2
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      zustand: 5.0.3(@types/react@19.0.0)(react@19.0.4)(use-sync-external-store@1.4.0(react@19.0.4))
-    transitivePeerDependencies:
-      - '@types/react'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - bufferutil
-      - debug
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - mppx
-      - react
-      - supports-color
-      - typescript
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
-    optional: true
 
   '@bcoe/v8-coverage@0.2.3': {}
 
@@ -11489,27 +11437,6 @@ snapshots:
       preact: 10.29.8
     transitivePeerDependencies:
       - preact-render-to-string
-
-  '@coinbase/wallet-sdk@4.3.6(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@noble/hashes': 1.4.0
-      clsx: 1.2.1
-      eventemitter3: 5.0.1
-      idb-keyval: 6.2.1
-      ox: 0.6.9(typescript@5.7.3)(zod@3.25.76)
-      preact: 10.24.2
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      zustand: 5.0.3(@types/react@19.0.0)(react@19.0.4)(use-sync-external-store@1.4.0(react@19.0.4))
-    transitivePeerDependencies:
-      - '@types/react'
-      - bufferutil
-      - immer
-      - mppx
-      - react
-      - typescript
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
 
   '@coinbase/wallet-sdk@4.3.6(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
@@ -12636,14 +12563,6 @@ snapshots:
     dependencies:
       '@exodus/bitcoin-wallet-standard-core': 0.0.0
 
-  '@gemini-wallet/core@0.3.2(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))':
-    dependencies:
-      '@metamask/rpc-errors': 7.0.2
-      eventemitter3: 5.0.1
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - supports-color
-
   '@gemini-wallet/core@0.3.2(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))':
     dependencies:
       '@metamask/rpc-errors': 7.0.2
@@ -13089,6 +13008,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@msgpack/msgpack@3.1.2': {}
+
   '@msgpack/msgpack@3.1.3': {}
 
   '@multiformats/base-x@4.0.1': {}
@@ -13310,66 +13231,6 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@reown/appkit-adapter-wagmi@1.8.24(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-polyfills': 1.8.24
-      '@reown/appkit-scaffold-ui': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-utils': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@wagmi/core': 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))
-      '@walletconnect/universal-provider': 2.23.7(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      wagmi: 2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76)
-    optionalDependencies:
-      '@wagmi/connectors': 6.2.0(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))(zod@3.25.76)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@tanstack/react-query'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - expo-auth-session
-      - expo-crypto
-      - expo-web-browser
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - preact-render-to-string
-      - react
-      - react-native
-      - supports-color
-      - typescript
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-adapter-wagmi@1.8.24(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@reown/appkit': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -13442,18 +13303,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@reown/appkit-common@1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      big.js: 6.2.2
-      dayjs: 1.11.13
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - bufferutil
-      - mppx
-      - typescript
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-common@1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       big.js: 6.2.2
@@ -13502,18 +13351,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@reown/appkit-common@1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      big.js: 6.2.2
-      dayjs: 1.11.13
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - bufferutil
-      - mppx
-      - typescript
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-common@1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       big.js: 6.2.2
@@ -13523,42 +13360,6 @@ snapshots:
       - bufferutil
       - mppx
       - typescript
-      - utf-8-validate
-      - zod
-
-  '@reown/appkit-controllers@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-wallet': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@walletconnect/universal-provider': 2.21.0(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      valtio: 1.13.2(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
       - utf-8-validate
       - zod
 
@@ -13634,42 +13435,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@reown/appkit-controllers@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@walletconnect/universal-provider': 2.23.7(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-controllers@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -13677,43 +13442,6 @@ snapshots:
       '@walletconnect/universal-provider': 2.23.7(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
       viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@reown/appkit-pay@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-ui': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-utils': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      lit: 3.3.0
-      valtio: 1.13.2(@types/react@19.0.0)(react@19.0.4)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -13826,52 +13554,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@reown/appkit-pay@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-ui': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-utils': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      lit: 3.3.0
-      valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - react
-      - supports-color
-      - typescript
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-pay@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -13930,44 +13612,6 @@ snapshots:
     dependencies:
       buffer: 6.0.3
 
-  '@reown/appkit-scaffold-ui@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-ui': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-utils': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-wallet': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      lit: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - valtio
-      - zod
-
   '@reown/appkit-scaffold-ui@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@4.6.7)':
     dependencies:
       '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -14014,54 +13658,6 @@ snapshots:
       '@reown/appkit-ui': 1.8.19(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@reown/appkit-utils': 1.8.19(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@4.6.7)
       '@reown/appkit-wallet': 1.8.19(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      lit: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - react
-      - supports-color
-      - typescript
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - valtio
-      - zod
-
-  '@reown/appkit-scaffold-ui@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-pay': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-ui': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-utils': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
       lit: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -14150,42 +13746,6 @@ snapshots:
       - valtio
       - zod
 
-  '@reown/appkit-ui@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-wallet': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      lit: 3.3.0
-      qrcode: 1.5.3
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-ui@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -14259,43 +13819,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@reown/appkit-ui@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@phosphor-icons/webcomponents': 2.1.5
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      lit: 3.3.0
-      qrcode: 1.5.3
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@reown/appkit-ui@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@phosphor-icons/webcomponents': 2.1.5
@@ -14304,45 +13827,6 @@ snapshots:
       '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
       lit: 3.3.0
       qrcode: 1.5.3
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@reown/appkit-utils@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-polyfills': 1.7.8
-      '@reown/appkit-wallet': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/universal-provider': 2.21.0(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      valtio: 1.13.2(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -14423,63 +13907,9 @@ snapshots:
       valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
       viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
     optionalDependencies:
-      '@base-org/account': 2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+      '@base-org/account': 2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)
       '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - react
-      - supports-color
-      - typescript
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
-
-  '@reown/appkit-utils@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-polyfills': 1.8.24
-      '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@wallet-standard/wallet': 1.1.0
-      '@walletconnect/logger': 3.0.2
-      '@walletconnect/universal-provider': 2.23.7(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    optionalDependencies:
-      '@base-org/account': 2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@coinbase/wallet-sdk': 4.3.6(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -14657,50 +14087,6 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@reown/appkit@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-pay': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-polyfills': 1.7.8
-      '@reown/appkit-scaffold-ui': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-ui': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-utils': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(valtio@1.13.2(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-wallet': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@walletconnect/types': 2.21.0
-      '@walletconnect/universal-provider': 2.21.0(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      bs58: 6.0.0
-      valtio: 1.13.2(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@reown/appkit@1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@reown/appkit-common': 1.7.8(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -14760,61 +14146,6 @@ snapshots:
       semver: 7.7.2
       valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
       viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-    optionalDependencies:
-      '@lit/react': 1.0.8(@types/react@19.0.0)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - react
-      - supports-color
-      - typescript
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - zod
-
-  '@reown/appkit@1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit-common': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-controllers': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-pay': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-polyfills': 1.8.24
-      '@reown/appkit-scaffold-ui': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-ui': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@reown/appkit-utils': 1.8.24(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(valtio@2.1.7(@types/react@19.0.0)(react@19.0.4))(zod@3.25.76)
-      '@reown/appkit-wallet': 1.8.24(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)
-      '@walletconnect/universal-provider': 2.23.7(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      bs58: 6.0.0
-      semver: 7.7.2
-      valtio: 2.1.7(@types/react@19.0.0)(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     optionalDependencies:
       '@lit/react': 1.0.8(@types/react@19.0.0)
     transitivePeerDependencies:
@@ -15032,32 +14363,10 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.68.7':
     optional: true
 
-  '@safe-global/safe-apps-provider@0.18.6(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      events: 3.3.0
-    transitivePeerDependencies:
-      - bufferutil
-      - mppx
-      - typescript
-      - utf-8-validate
-      - zod
-
   '@safe-global/safe-apps-provider@0.18.6(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       events: 3.3.0
-    transitivePeerDependencies:
-      - bufferutil
-      - mppx
-      - typescript
-      - utf-8-validate
-      - zod
-
-  '@safe-global/safe-apps-sdk@9.1.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@safe-global/safe-gateway-typescript-sdk': 3.23.1
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     transitivePeerDependencies:
       - bufferutil
       - mppx
@@ -15113,7 +14422,7 @@ snapshots:
 
   '@scure/bip32@1.7.0':
     dependencies:
-      '@noble/curves': 1.9.1
+      '@noble/curves': 1.9.7
       '@noble/hashes': 1.8.0
       '@scure/base': 1.2.6
 
@@ -16131,51 +15440,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@to-nexus/core@2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)':
-    dependencies:
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/jsonrpc-ws-connection': 1.0.16(bufferutil@4.2.0)(utf-8-validate@6.0.6)
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.19.0
-      '@walletconnect/utils': 2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)
-      '@walletconnect/window-getters': 1.0.1
-      events: 3.3.0
-      lodash.isequal: 4.5.0
-      uint8arrays: 3.1.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@to-nexus/core@2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)(zod@3.22.4)':
     dependencies:
       '@walletconnect/heartbeat': 1.2.2
@@ -16340,43 +15604,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@to-nexus/sign-client@2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)':
-    dependencies:
-      '@to-nexus/core': 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.19.0
-      '@walletconnect/utils': 2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@to-nexus/sign-client@2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)(zod@3.22.4)':
     dependencies:
       '@to-nexus/core': 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)(zod@3.22.4)
@@ -16504,47 +15731,6 @@ snapshots:
       '@walletconnect/logger': 2.1.2
       '@walletconnect/types': 2.19.0
       '@walletconnect/utils': 2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      events: 3.3.0
-      lodash: 4.18.1
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@to-nexus/universal-provider@2.19.15(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@6.0.6)':
-    dependencies:
-      '@to-nexus/sign-client': 2.19.15(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.14)
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/types': 2.19.0
-      '@walletconnect/utils': 2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)
       events: 3.3.0
       lodash: 4.18.1
     transitivePeerDependencies:
@@ -17155,65 +16341,6 @@ snapshots:
 
   '@vue/shared@3.4.3': {}
 
-  '@wagmi/connectors@6.2.0(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))(zod@3.25.76)':
-    dependencies:
-      '@base-org/account': 2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@coinbase/wallet-sdk': 4.3.6(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@gemini-wallet/core': 0.3.2(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))
-      '@metamask/sdk': 0.33.1(bufferutil@4.2.0)(encoding@0.1.14)(utf-8-validate@5.0.10)
-      '@safe-global/safe-apps-provider': 0.18.6(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@safe-global/safe-apps-sdk': 9.1.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@wagmi/core': 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))
-      '@walletconnect/ethereum-provider': 2.21.1(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      cbw-sdk: '@coinbase/wallet-sdk@3.9.3'
-      porto: 0.2.35(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@tanstack/react-query'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - expo-auth-session
-      - expo-crypto
-      - expo-web-browser
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - preact-render-to-string
-      - react
-      - react-native
-      - supports-color
-      - uploadthing
-      - use-sync-external-store
-      - utf-8-validate
-      - wagmi
-      - zod
-
   '@wagmi/connectors@6.2.0(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@base-org/account': 2.4.0(@types/react@19.0.0)(bufferutil@4.2.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(zod@4.6.7)
@@ -17273,21 +16400,6 @@ snapshots:
       - wagmi
       - zod
 
-  '@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))':
-    dependencies:
-      eventemitter3: 5.0.1
-      mipd: 0.0.7(typescript@5.7.3)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      zustand: 5.0.0(@types/react@19.0.0)(react@19.0.4)(use-sync-external-store@1.4.0(react@19.0.4))
-    optionalDependencies:
-      '@tanstack/query-core': 5.108.0
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - '@types/react'
-      - immer
-      - react
-      - use-sync-external-store
-
   '@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))':
     dependencies:
       eventemitter3: 5.0.1
@@ -17317,51 +16429,6 @@ snapshots:
     dependencies:
       '@wallet-standard/base': 1.1.0
 
-  '@walletconnect/core@2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/jsonrpc-ws-connection': 1.0.16(bufferutil@4.2.0)(utf-8-validate@5.0.10)
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.21.0
-      '@walletconnect/utils': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
-      events: 3.3.0
-      uint8arrays: 3.1.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@walletconnect/core@2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@walletconnect/heartbeat': 1.2.2
@@ -17377,51 +16444,6 @@ snapshots:
       '@walletconnect/time': 1.0.2
       '@walletconnect/types': 2.21.0
       '@walletconnect/utils': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
-      events: 3.3.0
-      uint8arrays: 3.1.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/core@2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/jsonrpc-ws-connection': 1.0.16(bufferutil@4.2.0)(utf-8-validate@5.0.10)
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.21.1
-      '@walletconnect/utils': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       '@walletconnect/window-getters': 1.0.1
       es-toolkit: 1.33.0
       events: 3.3.0
@@ -17492,50 +16514,6 @@ snapshots:
       - db0
       - ioredis
       - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/core@2.23.7(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/jsonrpc-ws-connection': 1.0.16(bufferutil@4.2.0)(utf-8-validate@5.0.10)
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 3.0.2
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.23.7
-      '@walletconnect/utils': 2.23.7(typescript@5.7.3)(zod@3.25.76)
-      '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.44.0
-      events: 3.3.0
-      uint8arrays: 3.1.1
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
       - typescript
       - uploadthing
       - utf-8-validate
@@ -17632,48 +16610,6 @@ snapshots:
   '@walletconnect/environment@1.0.1':
     dependencies:
       tslib: 1.14.1
-
-  '@walletconnect/ethereum-provider@2.21.1(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@reown/appkit': 1.7.8(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.14)
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/sign-client': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/types': 2.21.1
-      '@walletconnect/universal-provider': 2.21.1(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/utils': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - react
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
 
   '@walletconnect/ethereum-provider@2.21.1(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
@@ -17851,6 +16787,11 @@ snapshots:
       '@walletconnect/safe-json': 1.0.2
       pino: 7.11.0
 
+  '@walletconnect/logger@3.0.0':
+    dependencies:
+      '@walletconnect/safe-json': 1.0.2
+      pino: 10.0.0
+
   '@walletconnect/logger@3.0.2':
     dependencies:
       '@walletconnect/safe-json': 1.0.2
@@ -17866,48 +16807,11 @@ snapshots:
       '@noble/hashes': 1.7.0
       '@walletconnect/safe-json': 1.0.2
       '@walletconnect/time': 1.0.2
-      uint8arrays: 3.1.0
+      uint8arrays: 3.0.0
 
   '@walletconnect/safe-json@1.0.2':
     dependencies:
       tslib: 1.14.1
-
-  '@walletconnect/sign-client@2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/core': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.21.0
-      '@walletconnect/utils': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
 
   '@walletconnect/sign-client@2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
@@ -17919,43 +16823,6 @@ snapshots:
       '@walletconnect/time': 1.0.2
       '@walletconnect/types': 2.21.0
       '@walletconnect/utils': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/sign-client@2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/core': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.21.1
-      '@walletconnect/utils': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -18015,42 +16882,6 @@ snapshots:
       - db0
       - ioredis
       - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/sign-client@2.23.7(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/core': 2.23.7(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/logger': 3.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.23.7
-      '@walletconnect/utils': 2.23.7(typescript@5.7.3)(zod@3.25.76)
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
       - typescript
       - uploadthing
       - utf-8-validate
@@ -18129,35 +16960,6 @@ snapshots:
   '@walletconnect/time@1.0.2':
     dependencies:
       tslib: 1.14.1
-
-  '@walletconnect/types@2.18.0':
-    dependencies:
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/heartbeat': 1.2.2
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - db0
-      - ioredis
-      - uploadthing
 
   '@walletconnect/types@2.19.0':
     dependencies:
@@ -18246,6 +17048,35 @@ snapshots:
       - ioredis
       - uploadthing
 
+  '@walletconnect/types@2.22.4':
+    dependencies:
+      '@walletconnect/events': 1.0.1
+      '@walletconnect/heartbeat': 1.2.2
+      '@walletconnect/jsonrpc-types': 1.0.4
+      '@walletconnect/keyvaluestorage': 1.1.1
+      '@walletconnect/logger': 3.0.0
+      events: 3.3.0
+    transitivePeerDependencies:
+      - '@azure/app-configuration'
+      - '@azure/cosmos'
+      - '@azure/data-tables'
+      - '@azure/identity'
+      - '@azure/keyvault-secrets'
+      - '@azure/storage-blob'
+      - '@capacitor/preferences'
+      - '@deno/kv'
+      - '@netlify/blobs'
+      - '@planetscale/database'
+      - '@react-native-async-storage/async-storage'
+      - '@upstash/redis'
+      - '@vercel/blob'
+      - '@vercel/functions'
+      - '@vercel/kv'
+      - aws4fetch
+      - db0
+      - ioredis
+      - uploadthing
+
   '@walletconnect/types@2.23.7':
     dependencies:
       '@walletconnect/events': 1.0.1
@@ -18304,47 +17135,6 @@ snapshots:
       - ioredis
       - uploadthing
 
-  '@walletconnect/universal-provider@2.21.0(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.14)
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/sign-client': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/types': 2.21.0
-      '@walletconnect/utils': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      es-toolkit: 1.33.0
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@walletconnect/universal-provider@2.21.0(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@walletconnect/events': 1.0.1
@@ -18357,47 +17147,6 @@ snapshots:
       '@walletconnect/sign-client': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@walletconnect/types': 2.21.0
       '@walletconnect/utils': 2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-      es-toolkit: 1.33.0
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/universal-provider@2.21.1(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.14)
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 2.1.2
-      '@walletconnect/sign-client': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/types': 2.21.1
-      '@walletconnect/utils': 2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
       es-toolkit: 1.33.0
       events: 3.3.0
     transitivePeerDependencies:
@@ -18463,46 +17212,6 @@ snapshots:
       - encoding
       - ioredis
       - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/universal-provider@2.23.7(bufferutil@4.2.0)(encoding@0.1.14)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@walletconnect/events': 1.0.1
-      '@walletconnect/jsonrpc-http-connection': 1.0.8(encoding@0.1.14)
-      '@walletconnect/jsonrpc-provider': 1.0.14
-      '@walletconnect/jsonrpc-types': 1.0.4
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 3.0.2
-      '@walletconnect/sign-client': 2.23.7(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      '@walletconnect/types': 2.23.7
-      '@walletconnect/utils': 2.23.7(typescript@5.7.3)(zod@3.25.76)
-      es-toolkit: 1.44.0
-      events: 3.3.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - encoding
-      - ioredis
       - typescript
       - uploadthing
       - utf-8-validate
@@ -18588,46 +17297,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@walletconnect/utils@2.18.0':
-    dependencies:
-      '@ethersproject/transactions': 5.7.0
-      '@noble/ciphers': 1.2.1
-      '@noble/curves': 1.8.1
-      '@noble/hashes': 1.7.1
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.18.0
-      '@walletconnect/window-getters': 1.0.1
-      '@walletconnect/window-metadata': 1.0.1
-      detect-browser: 5.3.0
-      elliptic: 6.6.1
-      query-string: 7.1.3
-      uint8arrays: 3.1.0
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - db0
-      - ioredis
-      - uploadthing
-
   '@walletconnect/utils@2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)':
     dependencies:
       '@noble/ciphers': 1.2.1
@@ -18692,51 +17361,6 @@ snapshots:
       query-string: 7.1.3
       uint8arrays: 3.1.0
       viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/utils@2.19.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)':
-    dependencies:
-      '@noble/ciphers': 1.2.1
-      '@noble/curves': 1.8.1
-      '@noble/hashes': 1.7.1
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.19.0
-      '@walletconnect/window-getters': 1.0.1
-      '@walletconnect/window-metadata': 1.0.1
-      detect-browser: 5.3.0
-      elliptic: 6.6.1
-      query-string: 7.1.3
-      uint8arrays: 3.1.0
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -18853,51 +17477,6 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@walletconnect/utils@2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@noble/ciphers': 1.2.1
-      '@noble/curves': 1.8.1
-      '@noble/hashes': 1.7.1
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.21.0
-      '@walletconnect/window-getters': 1.0.1
-      '@walletconnect/window-metadata': 1.0.1
-      bs58: 6.0.0
-      detect-browser: 5.3.0
-      query-string: 7.1.3
-      uint8arrays: 3.1.0
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
   '@walletconnect/utils@2.21.0(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@noble/ciphers': 1.2.1
@@ -18917,51 +17496,6 @@ snapshots:
       query-string: 7.1.3
       uint8arrays: 3.1.0
       viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - ioredis
-      - mppx
-      - typescript
-      - uploadthing
-      - utf-8-validate
-      - zod
-
-  '@walletconnect/utils@2.21.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)':
-    dependencies:
-      '@noble/ciphers': 1.2.1
-      '@noble/curves': 1.8.1
-      '@noble/hashes': 1.7.1
-      '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/relay-api': 1.0.11
-      '@walletconnect/relay-auth': 1.1.0
-      '@walletconnect/safe-json': 1.0.2
-      '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.21.1
-      '@walletconnect/window-getters': 1.0.1
-      '@walletconnect/window-metadata': 1.0.1
-      bs58: 6.0.0
-      detect-browser: 5.3.0
-      query-string: 7.1.3
-      uint8arrays: 3.1.0
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -19033,26 +17567,27 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@walletconnect/utils@2.23.7(typescript@5.7.3)(zod@3.25.76)':
+  '@walletconnect/utils@2.22.4(typescript@5.7.3)(zod@4.6.7)':
     dependencies:
-      '@msgpack/msgpack': 3.1.3
+      '@msgpack/msgpack': 3.1.2
       '@noble/ciphers': 1.3.0
       '@noble/curves': 1.9.7
       '@noble/hashes': 1.8.0
       '@scure/base': 1.2.6
       '@walletconnect/jsonrpc-utils': 1.0.8
       '@walletconnect/keyvaluestorage': 1.1.1
-      '@walletconnect/logger': 3.0.2
+      '@walletconnect/logger': 3.0.0
       '@walletconnect/relay-api': 1.0.11
       '@walletconnect/relay-auth': 1.1.0
       '@walletconnect/safe-json': 1.0.2
       '@walletconnect/time': 1.0.2
-      '@walletconnect/types': 2.23.7
+      '@walletconnect/types': 2.22.4
       '@walletconnect/window-getters': 1.0.1
       '@walletconnect/window-metadata': 1.0.1
       blakejs: 1.2.1
+      bs58: 6.0.0
       detect-browser: 5.3.0
-      ox: 0.9.3(typescript@5.7.3)(zod@3.25.76)
+      ox: 0.9.3(typescript@5.7.3)(zod@4.6.7)
       uint8arrays: 3.1.1
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -19272,6 +17807,11 @@ snapshots:
       typescript: 5.7.3
       zod: 4.6.7
 
+  abitype@1.3.0(typescript@5.7.3)(zod@3.22.4):
+    optionalDependencies:
+      typescript: 5.7.3
+      zod: 3.22.4
+
   abitype@1.3.0(typescript@5.7.3)(zod@3.25.76):
     optionalDependencies:
       typescript: 5.7.3
@@ -19418,13 +17958,13 @@ snapshots:
 
   asn1.js@4.10.1:
     dependencies:
-      bn.js: 4.11.6
+      bn.js: 4.12.5
       inherits: 2.0.4
       minimalistic-assert: 1.0.1
 
   asn1.js@5.4.1:
     dependencies:
-      bn.js: 4.11.6
+      bn.js: 4.12.5
       inherits: 2.0.4
       minimalistic-assert: 1.0.1
       safer-buffer: 2.1.2
@@ -19986,7 +18526,7 @@ snapshots:
 
   cids@0.7.5:
     dependencies:
-      buffer: 5.7.1
+      buffer: 5.5.0
       class-is: 1.1.0
       multibase: 0.6.1
       multicodec: 1.0.4
@@ -19997,7 +18537,7 @@ snapshots:
       multibase: 4.0.6
       multicodec: 3.2.1
       multihashes: 4.0.3
-      uint8arrays: 3.1.1
+      uint8arrays: 3.0.0
 
   cipher-base@1.0.7:
     dependencies:
@@ -20424,7 +18964,7 @@ snapshots:
 
   diffie-hellman@5.0.3:
     dependencies:
-      bn.js: 4.11.6
+      bn.js: 4.12.5
       miller-rabin: 4.0.1
       randombytes: 2.1.0
 
@@ -22770,7 +21310,7 @@ snapshots:
       pem-jwk: 2.0.0
       protobufjs: 7.6.6
       secp256k1: 4.0.5
-      uint8arrays: 3.1.1
+      uint8arrays: 3.0.0
       ursa-optional: 0.10.2
 
   libsodium-wrappers@0.7.16:
@@ -22988,7 +21528,7 @@ snapshots:
 
   miller-rabin@4.0.1:
     dependencies:
-      bn.js: 4.11.6
+      bn.js: 4.12.5
       brorand: 1.1.0
 
   mime-db@1.52.0: {}
@@ -23148,12 +21688,12 @@ snapshots:
   multibase@0.6.1:
     dependencies:
       base-x: 3.0.11
-      buffer: 5.7.1
+      buffer: 5.5.0
 
   multibase@0.7.0:
     dependencies:
       base-x: 3.0.11
-      buffer: 5.7.1
+      buffer: 5.5.0
 
   multibase@3.1.2:
     dependencies:
@@ -23180,21 +21720,21 @@ snapshots:
 
   multicodec@3.2.1:
     dependencies:
-      uint8arrays: 3.1.1
+      uint8arrays: 3.0.0
       varint: 6.0.0
 
   multiformats@9.9.0: {}
 
   multihashes@0.4.21:
     dependencies:
-      buffer: 5.7.1
+      buffer: 5.5.0
       multibase: 0.7.0
       varint: 5.0.2
 
   multihashes@4.0.3:
     dependencies:
       multibase: 4.0.6
-      uint8arrays: 3.1.1
+      uint8arrays: 3.0.0
       varint: 5.0.2
 
   multihashing-async@2.1.4:
@@ -23204,7 +21744,7 @@ snapshots:
       js-sha3: 0.8.0
       multihashes: 4.0.3
       murmurhash3js-revisited: 3.0.0
-      uint8arrays: 3.1.1
+      uint8arrays: 3.0.0
 
   murmurhash3js-revisited@3.0.0: {}
 
@@ -23425,21 +21965,6 @@ snapshots:
       object-keys: 1.1.1
       safe-push-apply: 1.0.0
 
-  ox@0.14.67(typescript@5.7.3):
-    dependencies:
-      '@adraffy/ens-normalize': 1.11.1
-      '@noble/ciphers': 1.3.0
-      '@noble/curves': 1.9.1
-      '@noble/hashes': 1.8.0
-      '@scure/bip32': 1.7.0
-      '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.7.3)(zod@4.6.7)
-      eventemitter3: 5.0.1
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - zod
-
   ox@0.14.67(typescript@5.7.3)(zod@3.22.4):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
@@ -23448,7 +21973,7 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.7.3)(zod@3.22.4)
+      abitype: 1.3.0(typescript@5.7.3)(zod@3.22.4)
       eventemitter3: 5.0.1
     optionalDependencies:
       typescript: 5.7.3
@@ -23463,7 +21988,7 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.7.3)(zod@3.25.76)
+      abitype: 1.3.0(typescript@5.7.3)(zod@3.25.76)
       eventemitter3: 5.0.1
     optionalDependencies:
       typescript: 5.7.3
@@ -23478,21 +22003,7 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.7.3)(zod@4.6.7)
-      eventemitter3: 5.0.1
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - zod
-
-  ox@0.6.9(typescript@5.7.3)(zod@3.25.76):
-    dependencies:
-      '@adraffy/ens-normalize': 1.11.1
-      '@noble/curves': 1.9.7
-      '@noble/hashes': 1.8.0
-      '@scure/bip32': 1.7.0
-      '@scure/bip39': 1.6.0
-      abitype: 1.3.0(typescript@5.7.3)(zod@3.25.76)
+      abitype: 1.3.0(typescript@5.7.3)(zod@4.6.7)
       eventemitter3: 5.0.1
     optionalDependencies:
       typescript: 5.7.3
@@ -23522,21 +22033,6 @@ snapshots:
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.3.0(typescript@5.7.3)(zod@4.6.7)
-      eventemitter3: 5.0.1
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - zod
-
-  ox@0.9.3(typescript@5.7.3)(zod@3.25.76):
-    dependencies:
-      '@adraffy/ens-normalize': 1.11.1
-      '@noble/ciphers': 1.3.0
-      '@noble/curves': 1.9.1
-      '@noble/hashes': 1.8.0
-      '@scure/bip32': 1.7.0
-      '@scure/bip39': 1.6.0
-      abitype: 1.3.0(typescript@5.7.3)(zod@3.25.76)
       eventemitter3: 5.0.1
     optionalDependencies:
       typescript: 5.7.3
@@ -23791,26 +22287,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  porto@0.2.35(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76)):
-    dependencies:
-      '@wagmi/core': 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))
-      hono: 4.13.19
-      idb-keyval: 6.3.0
-      mipd: 0.0.7(typescript@5.7.3)
-      ox: 0.9.17(typescript@5.7.3)(zod@4.6.7)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-      zod: 4.6.7
-      zustand: 5.1.0(@types/react@19.0.0)(react@19.0.4)(use-sync-external-store@1.4.0(react@19.0.4))
-    optionalDependencies:
-      '@tanstack/react-query': 5.108.0(@types/react@19.0.0)(react@19.0.4)
-      react: 19.0.4
-      typescript: 5.7.3
-      wagmi: 2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76)
-    transitivePeerDependencies:
-      - '@types/react'
-      - immer
-      - use-sync-external-store
-
   porto@0.2.35(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7)))(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(zod@4.6.7)):
     dependencies:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))
@@ -23886,7 +22362,7 @@ snapshots:
     dependencies:
       protocol-buffers-schema: 3.6.1
       signed-varint: 2.0.1
-      uint8arrays: 3.1.1
+      uint8arrays: 3.0.0
       varint: 5.0.2
 
   proxy-addr@2.0.8:
@@ -23908,7 +22384,7 @@ snapshots:
 
   public-encrypt@4.0.3:
     dependencies:
-      bn.js: 4.11.6
+      bn.js: 4.12.5
       browserify-rsa: 4.1.1
       create-hash: 1.2.0
       parse-asn1: 5.1.10
@@ -24733,7 +23209,7 @@ snapshots:
   swarm-js@0.1.42(bufferutil@4.2.0)(utf-8-validate@5.0.10):
     dependencies:
       bluebird: 3.7.2
-      buffer: 5.7.1
+      buffer: 5.5.0
       eth-lib: 0.1.29(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       fs-extra: 4.0.3
       got: 11.8.6
@@ -25227,9 +23703,9 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.7.3)(zod@4.6.7)
+      abitype: 1.2.3(typescript@5.7.3)(zod@3.25.76)
       isows: 1.0.7(ws@8.23.0(bufferutil@4.2.0)(utf-8-validate@5.0.10))
-      ox: 0.14.67(typescript@5.7.3)
+      ox: 0.14.67(typescript@5.7.3)(zod@3.25.76)
       ws: 8.23.0(bufferutil@4.2.0)(utf-8-validate@5.0.10)
     optionalDependencies:
       typescript: 5.7.3
@@ -25282,23 +23758,6 @@ snapshots:
       isows: 1.0.7(ws@8.23.0(bufferutil@4.2.0)(utf-8-validate@5.0.10))
       ox: 0.14.67(typescript@5.7.3)(zod@4.6.7)
       ws: 8.23.0(bufferutil@4.2.0)(utf-8-validate@5.0.10)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
-      - zod
-
-  viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@6.0.6):
-    dependencies:
-      '@noble/curves': 1.9.1
-      '@noble/hashes': 1.8.0
-      '@scure/bip32': 1.7.0
-      '@scure/bip39': 1.6.0
-      abitype: 1.2.3(typescript@5.7.3)(zod@4.6.7)
-      isows: 1.0.7(ws@8.23.0(bufferutil@4.2.0)(utf-8-validate@6.0.6))
-      ox: 0.14.67(typescript@5.7.3)
-      ws: 8.23.0(bufferutil@4.2.0)(utf-8-validate@6.0.6)
     optionalDependencies:
       typescript: 5.7.3
     transitivePeerDependencies:
@@ -25467,57 +23926,6 @@ snapshots:
   w3c-xmlserializer@5.0.0:
     dependencies:
       xml-name-validator: 5.0.0
-
-  wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76):
-    dependencies:
-      '@tanstack/react-query': 5.108.0(@types/react@19.0.0)(react@19.0.4)
-      '@wagmi/connectors': 6.2.0(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(@wagmi/core@2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))(zod@3.25.76))(zod@3.25.76)
-      '@wagmi/core': 2.22.1(@tanstack/query-core@5.108.0)(@types/react@19.0.0)(react@19.0.4)(typescript@5.7.3)(use-sync-external-store@1.4.0(react@19.0.4))(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76))
-      react: 19.0.4
-      use-sync-external-store: 1.4.0(react@19.0.4)
-      viem: 2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@3.25.76)
-    optionalDependencies:
-      typescript: 5.7.3
-    transitivePeerDependencies:
-      - '@azure/app-configuration'
-      - '@azure/cosmos'
-      - '@azure/data-tables'
-      - '@azure/identity'
-      - '@azure/keyvault-secrets'
-      - '@azure/storage-blob'
-      - '@capacitor/preferences'
-      - '@deno/kv'
-      - '@netlify/blobs'
-      - '@planetscale/database'
-      - '@react-native-async-storage/async-storage'
-      - '@tanstack/query-core'
-      - '@types/react'
-      - '@upstash/redis'
-      - '@vercel/blob'
-      - '@vercel/functions'
-      - '@vercel/kv'
-      - '@x402/core'
-      - '@x402/evm'
-      - '@x402/extensions'
-      - '@x402/svm'
-      - aws4fetch
-      - bufferutil
-      - db0
-      - debug
-      - encoding
-      - expo-auth-session
-      - expo-crypto
-      - expo-web-browser
-      - fastestsmallesttextencoderdecoder
-      - immer
-      - ioredis
-      - mppx
-      - preact-render-to-string
-      - react-native
-      - supports-color
-      - uploadthing
-      - utf-8-validate
-      - zod
 
   wagmi@2.19.5(@tanstack/query-core@5.108.0)(@tanstack/react-query@5.108.0(@types/react@19.0.0)(react@19.0.4))(@types/react@19.0.0)(bufferutil@4.2.0)(encoding@0.1.14)(react@19.0.4)(typescript@5.7.3)(utf-8-validate@5.0.10)(viem@2.58.1(bufferutil@4.2.0)(typescript@5.7.3)(utf-8-validate@5.0.10)(zod@4.6.7))(zod@4.6.7):
     dependencies:

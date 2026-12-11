@@ -53,7 +53,7 @@
     "@walletconnect/keyvaluestorage": "1.1.1",
     "@walletconnect/logger": "2.1.2",
     "@walletconnect/types": "2.19.0",
-    "@walletconnect/utils": "2.19.0",
+    "@walletconnect/utils": "2.22.4",
     "events": "3.3.0",
     "lodash": "4.17.21"
   },
