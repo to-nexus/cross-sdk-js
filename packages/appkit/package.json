@@ -110,7 +110,7 @@
     "@to-nexus/appkit-utils": "workspace:*",
     "@to-nexus/appkit-wallet": "workspace:*",
     "@to-nexus/appkit-wallet-button": "workspace:*",
-    "@to-nexus/universal-provider": "2.19.15",
+    "@to-nexus/universal-provider": "2.19.17",
     "@walletconnect/types": "2.22.4",
     "@walletconnect/utils": "2.22.4",
     "bs58": "6.0.0",
